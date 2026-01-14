@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: url('your-background-image.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: white;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+/* ব্যাকগ্রাউন্ড কিছুটা অন্ধকার করার জন্য */
+.overlay {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: -1;
+}
+
+.container {
+    width: 100%;
+    max-width: 450px;
+    padding: 20px;
+    text-align: center;
+}
+
+.header-logo {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.forton-logo {
+    width: 30px;
+    margin-right: 8px;
+}
+
+.profile-img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid transparent;
+    background: linear-gradient(white, white) padding-box, 
+                linear-gradient(to right, #00c6ff, #0072ff) border-box;
+    margin-bottom: 20px;
+}
+
+h1 { font-size: 28px; margin-bottom: 15px; }
+.bio { font-size: 16px; margin-bottom: 15px; opacity: 0.9; }
+.stats { font-size: 14px; margin-bottom: 15px; color: #ccc; padding: 0 10px; }
+.call-to-action { font-size: 15px; margin-bottom: 30px; }
+
+.links-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.link-card {
+    background: #0084ff; /* নীল বাটন */
+    color: white;
+    text-decoration: none;
+    padding: 16px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    transition: 0.3s;
+}
+
+.link-card i {
+    font-size: 20px;
+    margin-right: 15px;
+    margin-left: 10px;
+}
+
+.link-card:hover {
+    background: #0066cc;
+    transform: translateY(-2px);
+}
+
+.footer {
+    margin-top: 40px;
+    padding-bottom: 20px;
+}
+
+.quote { font-style: italic; opacity: 0.8; margin-bottom: 20px; }
+.copyright { font-size: 12px; opacity: 0.6; }
